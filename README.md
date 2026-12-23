@@ -43,7 +43,7 @@ The app will open at `http://localhost:8501`.
 
 \`\`\`
 portfolio/
-├── app.py              # main app — layout, sections, and your info
+├── app.py               # main app — layout, sections, and your info
 ├── style.css            # all styling (dark theme, cards, buttons)
 ├── requirements.txt
 ├── data/
