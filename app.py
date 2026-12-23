@@ -65,7 +65,7 @@ EXPERIENCE = [
         ],
     },
 ]
-# function part ============================================================
+# function of the part of the program
 
 
 def load_css(path: str):
