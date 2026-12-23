@@ -4,9 +4,8 @@ from pathlib import Path
 
 import streamlit as st
 
-# ============================================================
-# EDIT THIS SECTION WITH YOUR OWN INFO
-# ============================================================
+# My personal information 
+
 NAME = "Mrinmoy Talukder"  # NOTE: your resume spells it "Talukder"; GitHub/LinkedIn use "Talukdar" — pick one and I'll match it everywhere
 ROLE_LINE = "Data Scientist"
 LOCATION = "Guwahati, Assam, India"
